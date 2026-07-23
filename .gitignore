@@ -1,0 +1,29 @@
+# Binaries
+bin/
+/docgen
+/wikipedia
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test / coverage output
+coverage.out
+coverage.html
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Generated docs site
+doc/public/
+
+# Local env
+.env
